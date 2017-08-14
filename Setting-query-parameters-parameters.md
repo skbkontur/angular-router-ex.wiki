@@ -1,24 +1,10 @@
 To set query parameters, use Router's `setQuery` or `updateQuery` method and pass `QueryParams` object as argument
 
 ```typescript
-export type QueryParams = {[id: string]: QueryParam};
-export type QueryParam = string|boolean|Array<string|boolean>;
-
 setQuery(p: QueryParams, navigationExtras?: NavigationExtras): Promise<any>;
 updateQuery(p: QueryParams, navigationExtras?: NavigationExtras): Promise<any>;
 ```
-
-Extra parameters:
-```typescript
-export interface NavigationExtras {
-    replaceUrl?: boolean;
-    force?: boolean;
-}
-```
-
-
-* replaceUrl - replace current url in browser history (aka redirect, so user cannot return there via back button in browser)
-* force - force reload url, even if the route is already loaded now
+QueryParams and Navigation extras explained at [Tracking query parameters](https://github.com/skbkontur/angular-router-ex/wiki/Tracking-query-parameters)
 
 Example:
 ```typescript
