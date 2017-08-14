@@ -1,0 +1,15 @@
+Welcome to the Angular router EX wiki!
+
+# How to use router features
+
+* Navigating via API and links decorator
+* Tracking route parameters
+* Tracking query parameters
+* Tracking navigation events
+* Lazy loaded routes
+* Routing custom paths with loadModuleCondition
+* Default page and 404 page 
+* Caching and reusing routes (presistent routes)
+* Prerendering routes
+* Outlet hooks
+* Route guards
