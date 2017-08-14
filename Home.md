@@ -2,7 +2,7 @@ Welcome to the Angular router EX wiki!
 
 # How to use router features
 
-* Navigating via API and links decorator
+* [Navigating via API and links decorator](https://github.com/skbkontur/angular-router-ex/wiki/Navigating-via-API-and-links-decorator)
 * Tracking route parameters
 * Tracking query parameters
 * Tracking navigation events
