@@ -4,7 +4,8 @@ Welcome to the Angular router EX wiki!
 
 * [Navigating via API and links decorator](https://github.com/skbkontur/angular-router-ex/wiki/Navigating-via-API-and-links-decorator)
 * [Tracking route parameters](https://github.com/skbkontur/angular-router-ex/wiki/Tracking-route-parameters)
-* Tracking query parameters
+* [Tracking query parameters](https://github.com/skbkontur/angular-router-ex/wiki/Tracking-query-parameters)
+* Set query parameters
 * Tracking navigation events
 * Lazy loaded routes
 * Routing custom paths with loadModuleCondition
