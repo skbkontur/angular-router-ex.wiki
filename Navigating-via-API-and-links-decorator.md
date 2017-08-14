@@ -34,6 +34,7 @@ export class HomeComponent {
   navigateToAbout() {
     this.router.navigateByUrl("/about");
   }
+}
 ```
 
 
