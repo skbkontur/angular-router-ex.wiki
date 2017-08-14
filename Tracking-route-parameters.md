@@ -1,4 +1,4 @@
-to track  route parameters, i.e. `/items/:id`, where id is a parameter, you can use RouteContext API:
+To track route parameters, i.e. `/items/:id`, where id is a parameter, you can use RouteContext API by injecting `RouteContext` in your component. Please note, that it can only be injected from inside of router outlet.
 
 ## routeParams Observable
 
