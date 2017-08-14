@@ -34,7 +34,7 @@ export class SerpPageComponent OnInit {
 
 ## queryParams snapshot
 
-Use query params snapshot for synchronous one-time access i.e. for url /items/45?action=fullView
+Use query params snapshot for synchronous one-time access i.e. for url `/items/45?action=fullView`
 ``` typescript 
 let action = this.router.queryParamsSnapshot["action"];
 // action == 'fullView'
