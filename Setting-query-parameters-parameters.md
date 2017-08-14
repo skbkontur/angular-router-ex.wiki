@@ -4,7 +4,7 @@ To set query parameters, use Router's `setQuery` or `updateQuery` method and pas
 setQuery(p: QueryParams, navigationExtras?: NavigationExtras): Promise<any>;
 updateQuery(p: QueryParams, navigationExtras?: NavigationExtras): Promise<any>;
 ```
-QueryParams and Navigation extras explained at [Tracking query parameters](https://github.com/skbkontur/angular-router-ex/wiki/Tracking-query-parameters)
+`QueryParams` and `NavigationExtras` explained at [Tracking query parameters](https://github.com/skbkontur/angular-router-ex/wiki/Tracking-query-parameters)
 
 Example:
 ```typescript
