@@ -1,5 +1,3 @@
-# Navigating via API and links decorator
-
 To navigate between pages using angular-router-ex you can use provided HandleHrefNavigation directive to process ```<a href="...">``` links in templates or call ```navigateByUrl```.
 
 ## navigateByUrl
