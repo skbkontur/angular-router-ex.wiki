@@ -7,8 +7,7 @@ Welcome to the Angular router EX wiki!
 * [Tracking query parameters](https://github.com/skbkontur/angular-router-ex/wiki/Tracking-query-parameters)
 * [Setting query parameters](https://github.com/skbkontur/angular-router-ex/wiki/Setting-query-parameters-parameters)
 * [Tracking navigation events](https://github.com/skbkontur/angular-router-ex/wiki/Tracking-navigation-events)
-* Lazy loaded routes
-* Routing custom paths with loadModuleCondition
+* Lazy loaded routes and custom paths
 * Default page and 404 page 
 * Caching and reusing routes (presistent routes)
 * Prerendering routes
