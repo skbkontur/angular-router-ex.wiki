@@ -35,7 +35,7 @@ ngOnInit() {
 
 ## routeParams Snapshot
 Use route params snapshot for synchronous one-time access
-i.e. for url /items/45/domain/fruit
+i.e. for url `/items/45/domain/fruit`
 ``` typescript
 let itemDomain = this.route.routeParamsSnapshot["domain"];
 // itemDomain  == 'fruit'
