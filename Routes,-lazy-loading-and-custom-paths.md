@@ -25,3 +25,31 @@ export declare type LoadModuleCondition = (url: string) => boolean;
 * `canActivate` & `canDeactivate` - route guards similar to angular router implementation 
 * `loadModuleCondition` - function to determine module for this route, if it returns true, the module from `loadModule` is loaded. `(url: string) => boolean;`
 * `loadModule`- name of lazy-loaded module, or promise returnig a module containing more routes for matching, loaded if `loadModuleCondition` matches
+
+## Examples
+Syncronous route with parameter
+``` typescript
+{path: "/item/:id", component: ItemComponent},
+```
+
+Async route, loads extra module via webpack require.ensure
+``` typescript
+    {
+        path: "/detail", 
+        loadModule: () => {
+            return new Promise(resolve => {
+                require.ensure([], () => {
+                    resolve(require("./+detail/detail.module")["DetailModule"]);
+                }, "detail");
+            })
+        },
+        loadModuleCondition: url => (url.indexOf("/detail") === 0),
+    },
+```
+
+routes inside details module
+``` typescript
+  {path: '/detail', component: DetailComponent, canDeactivate: [DetailPageGuard]},
+  {path: '/detail/extra/:id', component: DetailExtraComponent}
+```
+
