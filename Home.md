@@ -9,7 +9,7 @@ Welcome to the Angular router EX wiki!
 * [Setting query parameters](https://github.com/skbkontur/angular-router-ex/wiki/Setting-query-parameters-parameters)
 * [Tracking navigation events](https://github.com/skbkontur/angular-router-ex/wiki/Tracking-navigation-events)
 * [Default page and error pages](https://github.com/skbkontur/angular-router-ex/wiki/Default-page-and-error-pages)
-* Caching and reusing routes (presistent routes)
+* [Caching and reusing routes (presistent routes)](https://github.com/skbkontur/angular-router-ex/wiki/Caching-and-reusing-routes-(presistent-routes))
 * Prerendering routes
 * Outlet hooks
 * Route guards
